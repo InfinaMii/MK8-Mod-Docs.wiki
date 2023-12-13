@@ -25,7 +25,7 @@ Custom course tutorial
 - Creating a KCL (collision) model
 - Importing to Track Studio
 - Editing the byaml (lap paths, map objects, etc)
-- Baking lights and shadows
+- Baking lights and shadows (pdf version available [here](https://docs.google.com/document/d/1TxgjOsM3FAJb-PnugwJeyd33MfTGPEtHCFolKVaIGHs))
 - UI creation + name modification
 
 Custom character tutorial
