@@ -11,7 +11,8 @@ This isn't a real software (copy+paste to add a new item to the list)
 Tool for preparing custom course models for use in Mario Kart 8
 - Blender ([download](https://www.blender.org/download/)) ([website](https://www.blender.org)) \
 Modelling software (used to create courses, characters etc.)
-- Switch Toolbox ([download](https://github.com/KillzXGaming/Switch-Toolbox/releases))
+- Switch Toolbox ([download](https://github.com/KillzXGaming/Switch-Toolbox/releases)) \
+Tool for viewing and editing multiple Nintendo file formats
 
 Planned pages:
 
