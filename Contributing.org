@@ -1,0 +1,17 @@
+To contribute to the wiki:
+
+Create a fork of this repo
+
+![image](https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/3acbe7ac-5fa7-4aff-acb4-9cc8469849ca)
+
+In your new repo, create a .md file with your page's contents (you can paste images to add them to the page)
+
+![image](https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/d2b9da91-c09d-4223-8f0c-77a39acf7866)
+
+![image](https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/f7ee320a-3bff-4540-8a65-efefef7380c0)
+
+Once you've commit your changes, open the Pull Requests tab and create a new pull request.
+
+![image](https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/46676d24-1a95-43f1-a489-b720175dc7a1)
+
+Your page should now be available for us to use on the wiki?? I think
