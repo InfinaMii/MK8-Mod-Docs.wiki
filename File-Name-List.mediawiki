@@ -1,0 +1,111 @@
+Below is a list of all file names in Mario Kart 8 + Mario Kart 8 Deluxe.
+
+# Characters
+Characters have both a long filename (e.g. in the Drivers folder) and a shortened filename (e.g. emblems).
+<br><br>
+
+{|
+! Name (English)
+! Long Filename
+! Shortened Filename
+|-
+| Mario
+| Mario
+| Mro
+|-
+| Baby Mario
+| BbMario
+| MroB
+|-
+| Metal Mario
+| MetalMario
+| MroM
+|-
+| Gold Mario
+| GoldMario
+| MroM
+|-
+| Tanooki Mario
+| TanukiMario
+| MroT
+|-
+| Luigi
+| Luigi
+| Lig
+|-
+| Baby Luigi
+| BbLuigi
+| LigB
+|-
+| Peach
+| Peach (+ PeachSuit)
+| Pch
+|-
+| Baby Peach
+| BbPeach
+| PchB
+|-
+| Pink Gold Peach
+| MetalPeach (+ MetalPeachSuit)
+| PchG
+|-
+| Cat Peach
+| CatPeach
+| PchC
+|-
+| Daisy
+| Daisy (+ DaisySuit)
+| Dsy
+|-
+| Baby Daisy
+| BbDaisy
+| DsyB
+|-
+| Rosalina
+| Rosetta (+ RosettaSuit)
+| Rst
+|-
+| Baby Rosalina
+| BbRosetta
+| RstB
+|-
+| Wario
+| Wario
+| Wro
+|-
+| Waluigi
+| Waluigi
+| Wlg
+|-
+| Yoshi
+| Yoshi (+ Yoshi_Tex00-08)
+| Ysi (00-08)
+|-
+| Toad
+| Kinopio
+| Kno
+|-
+| Toadette
+| Kinopico
+| Knc
+|-
+| Shy Guy
+| Heyho (+ Heyho_Tex00-08)
+| Hyh
+|-
+| Donkey Kong
+| DK
+| Dkg
+|-
+| Bowser
+| Koopa
+| Kop
+|-
+| Dry Bowser
+| HoneKoopa
+| KopB
+|-
+| Bowser Jr
+| KoopaJr
+| KopJ
+|}
