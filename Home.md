@@ -20,6 +20,7 @@ Miscellaneous
 - Tips and tricks
 - Texture references
 - Model references
+- [File Name List](https://github.com/InfinaMii/MK8-Mod-Docs/wiki/File-Name-List)
 
 Custom course tutorial
 - Model basics (curves, model scale, uv squares)
