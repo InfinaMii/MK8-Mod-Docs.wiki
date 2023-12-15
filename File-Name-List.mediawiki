@@ -109,3 +109,152 @@ Characters have both a long filename (e.g. in the Drivers folder) and a shortene
 | KoopaJr
 | KopJ
 |}
+
+{|
+! Name (English)
+! Filename
+|-
+|Tour Paris Promenade
+|Cnsw_11
+|-
+|3DS Toad Circuit 
+|Cnsw_12
+|-
+|N64 Choco Mountain
+|Cnsw_13
+|-
+|Wii Coconut Mall
+|Cnsw_14
+|-
+|Tour Tokyo Blur
+|Cnsw_15
+|-
+|DS Shroom Ridge
+|Cnsw_16
+|-
+|GBA Sky Garden
+|Cnsw_17
+|-
+|Ninja Hideaway
+|Cnsw_18
+|-
+|Tour New York Minute
+|Cnsw_21
+|-
+|SNES Mario Circuit 3
+|Cnsw_22
+|-
+|N64 Kalmari Desert
+|Cnsw_23
+|-
+|DS Waluigi Pinball
+|Cnsw_24
+|-
+|Tour Sydney Sprint
+|Cnsw_25
+|-
+|GBA Snow Land
+|Cnsw_26
+|-
+|Wii Mushroom Gorge
+|Cnsw_27
+|-
+|Sky-High Sundae
+|Cnsw_28
+|-
+|Tour London Loop
+|Cnsw_31
+|-
+|GBA Boo Lake
+|Cnsw_33
+|-
+|3DS Rock Rock Mountain
+|Cnsw_34
+|-
+|Wii Maple Treeway
+|Cnsw_62
+|-
+|Tour Berlin Byways
+|Cnsw_35
+|-
+|DS Peach Gardens
+|Cnsw_32
+|-
+|Merry Mountain
+|Cnsw_37
+|-
+|3DS Rainbow Road
+|Cnsw_38
+|-
+|Tour Amsterdam Drift
+|Cnsw_41
+|-
+|GBA Riverside Park
+|Cnsw_47
+|-
+|Wii DK Summit
+|Cnsw_42
+|-
+|Yoshi's Island
+|Cnsw_44
+|-
+|Tour Bangkok Rush
+|Cnsw_55
+|-
+|DS Mario Circuit
+|Cnsw_43
+|-
+|GCN Waluigi Stadium
+|Cnsw_36
+|-
+|Tour Singapore Speedway
+|Cnsw_45
+|-
+|Tour Athens Dash
+|Cnsw_65
+|-
+|GCN Daisy Crusier
+|Cnsw_46
+|-
+|Wii Moonview Highway
+|Cnsw_63
+|-
+|Squeaky Clean Sprint
+|Cnsw_58
+|-
+|Tour Los Angeles Laps
+|Cnsw_48
+|-
+|GBA Sunset Wilds
+|Cnsw_53
+|-
+|Wii Koopa Cape
+|Cnsw_52
+|-
+|Tour Vancouver Velocity
+|Cnsw_61
+|-
+|Tour Rome Avanti
+|Cnsw_54
+|-
+|GCN DK Mountain
+|Cnsw_56
+|-
+|Wii Daisy Circuit
+|Cnsw_66
+|-
+|Piranha Plant Cove
+|Cnsw_64
+|-
+|Tour Madrid Drive
+|Cnsw_51
+|-
+|3DS Rosalina's Ice World
+|Cnsw_67
+|-
+|SNES Bowser Castle 3
+|Cnsw_57
+|-
+|Wii Rainbow Road
+|Cnsw_68
+|}
