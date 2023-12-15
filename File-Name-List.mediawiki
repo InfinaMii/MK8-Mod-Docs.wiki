@@ -117,159 +117,442 @@ These are sorted by game, then alphabetically
 === Base Game (+ Wii U DLC) ===
 
 {|
+! Prefix
 ! Name (English)
 ! Filename
 |-
+|
+|Animal Crossing
+|Du_Animal (+ _Spring, _Summer, _Autumn, or _Winter)
+|-
+|
+|Big Blue
+|Du_BigBlue
+|-
+|
+|Bone Dry Dunes
+|Gu_Desert
+|-
+|
+|Bowser's Castle
+|Gu_BowserCastle
+|-
+|
+|Cloudtop Cruise
+|Gu_Cloud
+|-
+|
+|Dolphin Shoals
+|Gu_Ocean
+|-
+|
+|Dragon Driftway
+|Du_DragonRoad
+|-
+|
+|Electrodrome
+|Gu_Techno
+|-
+|
+|ExciteBike Arena
+|Du_ExciteBike
+|-
+|
+|Hyrule Circuit
+|Du_Hyrule
+|-
+|
+|Ice Ice Outpost
+|Du_IcePark
+|-
+|
+|Mario Circuit
+|Gu_MarioCircuit
+|-
+|
 |Mario Kart Stadium
 |Gu_FirstCircuit
+|-
+|
+|Mount Wario
+|Gu_SnowMountain
+|-
+|
+|Mute City
+|Du_MuteCity
+|-
+|
+|Rainbow Road
+|Gu_RainbowRoad
+|-
+|
+|Shy Guy Falls
+|Gu_Expert
+|-
+|
+|Sunshine Airport
+|Gu_Airport
+|-
+|
+|Super Bell Subway
+|Du_Metro
+|-
+|
+|Sweet Sweet Canyon
+|Gu_Cake
+|-
+|
+|Thwomp Ruins
+|Gu_DossunIseki
+|-
+|
+|Toad Harbor
+|Gu_City
+|-
+|
+|Twisted Mansion
+|Gu_HorrorHouse
+|-
+|
+|Water Park
+|Gu_WaterPark
+|-
+|
+|Wild Woods
+|Du_Woods
+|-
+|SNES
+|Donut Plains 3
+|Gsfc_DonutsPlain3
+|-
+|SNES
+|Rainbow Road
+|Dsfc_RainbowRoad
+|-
+|N64
+|Rainbow Road
+|G64_RainbowRoad
+|-
+|N64
+|Royal Raceway
+|G64_PeachCircuit
+|-
+|N64
+|Toad's Turnpike
+|G64_KinopioHighway
+|-
+|N64
+|Yoshi Valley
+|G64_YoshiValley
+|-
+|GBA
+|Cheese Land
+|Dagb_CheeseLand
+|-
+|GBA
+|Mario Circuit
+|Gagb_MarioCircuit
+|-
+|GBA
+|Ribbon Road
+|Dagb_RibbonRoad
+|-
+|GCN
+|Baby Park
+|Dgc_BabyPark
+|-
+|GCN
+|Dry Dry Desert
+|Ggc_DryDryDesert
+|-
+|GCN
+|Sherbet Land
+|Ggc_SherbetLand
+|-
+|GCN
+|Yoshi Circuit
+|Dgc_YoshiCircuit
+|-
+|DS
+|Cheep Cheep Beach
+|Gds_PukupukuBeach
+|-
+|DS
+|Tick Tock Clock
+|Gds_TickTockClock
+|-
+|DS
+|Wario Stadium
+|Gds_WarioStadium
+|-
+|Wii
+|Grumble Volcano
+|Gwii_GrumbleVolcano
+|-
+|Wii
+|Moo Moo Meadows
+|Gwii_MooMooMeadows
+|-
+|Wii
+|Wario's Gold Mine
+|Dwii_WariosMine
+|-
+|3DS
+|DK Jungle
+|G3ds_DKJungle
+|-
+|3DS
+|Pirahna Plant Slide
+|G3ds_PackunSlider
+|-
+|3DS
+|Music Park
+|G3ds_MusicPark
+|-
+|3DS
+|Neo Bowser City
+|D3ds_NeoBowserCity
 |}
 
-=== Booster Course Pass: ===
+=== Booster Course Pass ===
 {|
+! Prefix
 ! Name (English)
 ! Filename
 |-
+|
 |Merry Mountain
 |Cnsw_37
 |-
+|
 |Ninja Hideaway
 |Cnsw_18
 |-
+|
 |Piranha Plant Cove
 |Cnsw_64
 |-
+|
 |Sky-High Sundae
 |Cnsw_28
 |-
+|
 |Squeaky Clean Sprint
 |Cnsw_58
 |-
+|
 |Yoshi's Island
 |Cnsw_44
 |-
-|SNES Bowser Castle 3
+|SNES
+|Bowser Castle 3
 |Cnsw_57
 |-
-|SNES Mario Circuit 3
+|SNES
+|Mario Circuit 3
 |Cnsw_22
 |-
-|N64 Choco Mountain
+|N64
+|Choco Mountain
 |Cnsw_13
 |-
-|N64 Kalmari Desert
+|N64
+|Kalmari Desert
 |Cnsw_23
 |-
-|GBA Boo Lake
+|GBA
+|Boo Lake
 |Cnsw_33
 |-
-|GBA Riverside Park
+|GBA
+|Riverside Park
 |Cnsw_47
 |-
-|GBA Sky Garden
+|GBA
+|Sky Garden
 |Cnsw_17
 |-
-|GBA Snow Land
+|GBA
+|Snow Land
 |Cnsw_26
 |-
-|GBA Sunset Wilds
+|GBA
+|Sunset Wilds
 |Cnsw_53
 |-
-|GCN Daisy Crusier
+|GCN
+|Daisy Crusier
 |Cnsw_46
 |-
-|GCN DK Mountain
+|GCN
+|DK Mountain
 |Cnsw_56
 |-
-|GCN Waluigi Stadium
+|GCN
+|Waluigi Stadium
 |Cnsw_36
 |-
-|DS Mario Circuit
+|DS
+|Mario Circuit
 |Cnsw_43
 |-
-|DS Peach Gardens
+|DS
+|Peach Gardens
 |Cnsw_32
 |-
-|DS Shroom Ridge
+|DS
+|Shroom Ridge
 |Cnsw_16
 |-
-|DS Waluigi Pinball
+|DS
+|Waluigi Pinball
 |Cnsw_24
 |-
-|Wii Coconut Mall
+|Wii
+|Coconut Mall
 |Cnsw_14
 |-
-|Wii Daisy Circuit
+|Wii
+|Daisy Circuit
 |Cnsw_66
 |-
-|Wii DK Summit
+|Wii
+|DK Summit
 |Cnsw_42
 |-
-|Wii Koopa Cape
+|Wii
+|Koopa Cape
 |Cnsw_52
 |-
-|Wii Maple Treeway
+|Wii
+|Maple Treeway
 |Cnsw_62
 |-
-|Wii Moonview Highway
+|Wii
+|Moonview Highway
 |Cnsw_63
 |-
-|Wii Mushroom Gorge
+|Wii
+|Mushroom Gorge
 |Cnsw_27
 |-
-|Wii Rainbow Road
+|Wii
+|Rainbow Road
 |Cnsw_68
 |-
-|3DS Rainbow Road
+|3DS
+|Rainbow Road
 |Cnsw_38
 |-
-|3DS Rock Rock Mountain
+|3DS
+|Rock Rock Mountain
 |Cnsw_34
 |-
-|3DS Rosalina's Ice World
+|3DS
+|Rosalina's Ice World
 |Cnsw_67
 |-
-|3DS Toad Circuit 
+|3DS
+|Toad Circuit 
 |Cnsw_12
 |-
-|Tour Amsterdam Drift
+|Tour
+|Amsterdam Drift
 |Cnsw_41
 |-
-|Tour Athens Dash
+|Tour
+|Athens Dash
 |Cnsw_65
 |-
-|Tour Bangkok Rush
+|Tour
+|Bangkok Rush
 |Cnsw_55
 |-
-|Tour Berlin Byways
+|Tour
+|Berlin Byways
 |Cnsw_35
 |-
-|Tour London Loop
+|Tour
+|London Loop
 |Cnsw_31
 |-
-|Tour Los Angeles Laps
+|Tour
+|Los Angeles Laps
 |Cnsw_48
 |-
-|Tour Madrid Drive
+|Tour
+|Madrid Drive
 |Cnsw_51
 |-
-|Tour New York Minute
+|Tour
+|New York Minute
 |Cnsw_21
 |-
-|Tour Paris Promenade
+|Tour
+|Paris Promenade
 |Cnsw_11
 |-
-|Tour Rome Avanti
+|Tour
+|Rome Avanti
 |Cnsw_54
 |-
-|Tour Singapore Speedway
+|Tour
+|Singapore Speedway
 |Cnsw_45
 |-
-|Tour Sydney Sprint
+|Tour
+|Sydney Sprint
 |Cnsw_25
 |-
-|Tour Tokyo Blur
+|Tour
+|Tokyo Blur
 |Cnsw_15
 |-
-|Tour Vancouver Velocity
+|Tour
+|Vancouver Velocity
 |Cnsw_61
 |}
+
+=== Battle Courses===
+
+{|
+! Prefix
+! Name (English)
+! Filename
+|-
+|
+|Battle Stadium
+|Bu_BattleStadium
+|-
+|
+|Dragon Palace
+|Bu_Dojo
+|-
+|
+|Lunar Colony
+|Bu_Moon
+|-
+|
+|Sweet Sweet Kingdom
+|Bu_Sweets
+|-
+|
+|Urchin Underpass
+|Bu_DekaLine
+|-
+|SNES
+|Battle Course 1
+|Bsfc_Battle1
+|-
+|GCN
+|Luigi's Mansion
+|Bgc_LuigiMansion
+|-
+|3DS
+|Wuhu Town
+|B3ds_WuhuTown
+|}
+
+=== Miscellaneous ===
+
+Gu_Menu - empty stage to place characters/karts in, used for the Character Select screen
