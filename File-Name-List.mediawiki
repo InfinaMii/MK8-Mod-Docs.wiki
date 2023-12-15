@@ -114,10 +114,38 @@ Characters have both a long filename (e.g. in the Drivers folder) and a shortene
 
 These are sorted by game, then alphabetically
 
-Booster Course Pass:
+=== Base Game (+ Wii U DLC) ===
+
 {|
 ! Name (English)
 ! Filename
+|-
+|Mario Kart Stadium
+|Gu_FirstCircuit
+|}
+
+=== Booster Course Pass: ===
+{|
+! Name (English)
+! Filename
+|-
+|Merry Mountain
+|Cnsw_37
+|-
+|Ninja Hideaway
+|Cnsw_18
+|-
+|Piranha Plant Cove
+|Cnsw_64
+|-
+|Sky-High Sundae
+|Cnsw_28
+|-
+|Squeaky Clean Sprint
+|Cnsw_58
+|-
+|Yoshi's Island
+|Cnsw_44
 |-
 |SNES Bowser Castle 3
 |Cnsw_57
@@ -162,13 +190,16 @@ Booster Course Pass:
 |Cnsw_32
 |-
 |DS Shroom Ridge
-|my clipboard ate this one
+|Cnsw_16
 |-
 |DS Waluigi Pinball
 |Cnsw_24
 |-
 |Wii Coconut Mall
 |Cnsw_14
+|-
+|Wii Daisy Circuit
+|Cnsw_66
 |-
 |Wii DK Summit
 |Cnsw_42
@@ -200,66 +231,45 @@ Booster Course Pass:
 |3DS Toad Circuit 
 |Cnsw_12
 |-
-|Tour Paris Promenade
-|Cnsw_11
-|-
-|Tour Tokyo Blur
-|Cnsw_15
-|-
-|Ninja Hideaway
-|Cnsw_18
-|-
-|Tour New York Minute
-|Cnsw_21
-|-
-|Tour Sydney Sprint
-|Cnsw_25
-|-
-|Sky-High Sundae
-|Cnsw_28
-|-
-|Tour London Loop
-|Cnsw_31
-|-
-|Tour Berlin Byways
-|Cnsw_35
-|-
-|Merry Mountain
-|Cnsw_37
-|-
 |Tour Amsterdam Drift
 |Cnsw_41
-|-
-|Yoshi's Island
-|Cnsw_44
-|-
-|Tour Bangkok Rush
-|Cnsw_55
-|-
-|Tour Singapore Speedway
-|Cnsw_45
 |-
 |Tour Athens Dash
 |Cnsw_65
 |-
-|Squeaky Clean Sprint
-|Cnsw_58
+|Tour Bangkok Rush
+|Cnsw_55
+|-
+|Tour Berlin Byways
+|Cnsw_35
+|-
+|Tour London Loop
+|Cnsw_31
 |-
 |Tour Los Angeles Laps
 |Cnsw_48
 |-
-|Tour Vancouver Velocity
-|Cnsw_61
+|Tour Madrid Drive
+|Cnsw_51
+|-
+|Tour New York Minute
+|Cnsw_21
+|-
+|Tour Paris Promenade
+|Cnsw_11
 |-
 |Tour Rome Avanti
 |Cnsw_54
 |-
-|Wii Daisy Circuit
-|Cnsw_66
+|Tour Singapore Speedway
+|Cnsw_45
 |-
-|Piranha Plant Cove
-|Cnsw_64
+|Tour Sydney Sprint
+|Cnsw_25
 |-
-|Tour Madrid Drive
-|Cnsw_51
+|Tour Tokyo Blur
+|Cnsw_15
+|-
+|Tour Vancouver Velocity
+|Cnsw_61
 |}
