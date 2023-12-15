@@ -1,6 +1,6 @@
 Below is a list of all file names in Mario Kart 8 + Mario Kart 8 Deluxe.
 
-# Characters
+== Characters ==
 Characters have both a long filename (e.g. in the Drivers folder) and a shortened filename (e.g. emblems).
 <br><br>
 
@@ -110,30 +110,101 @@ Characters have both a long filename (e.g. in the Drivers folder) and a shortene
 | KopJ
 |}
 
+== Courses ==
+
+These are sorted by game, then alphabetically
+
+Booster Course Pass:
 {|
 ! Name (English)
 ! Filename
 |-
-|Tour Paris Promenade
-|Cnsw_11
+|SNES Bowser Castle 3
+|Cnsw_57
 |-
-|3DS Toad Circuit 
-|Cnsw_12
+|SNES Mario Circuit 3
+|Cnsw_22
 |-
 |N64 Choco Mountain
 |Cnsw_13
 |-
-|Wii Coconut Mall
-|Cnsw_14
+|N64 Kalmari Desert
+|Cnsw_23
 |-
-|Tour Tokyo Blur
-|Cnsw_15
+|GBA Boo Lake
+|Cnsw_33
 |-
-|DS Shroom Ridge
-|Cnsw_16
+|GBA Riverside Park
+|Cnsw_47
 |-
 |GBA Sky Garden
 |Cnsw_17
+|-
+|GBA Snow Land
+|Cnsw_26
+|-
+|GBA Sunset Wilds
+|Cnsw_53
+|-
+|GCN Daisy Crusier
+|Cnsw_46
+|-
+|GCN DK Mountain
+|Cnsw_56
+|-
+|GCN Waluigi Stadium
+|Cnsw_36
+|-
+|DS Mario Circuit
+|Cnsw_43
+|-
+|DS Peach Gardens
+|Cnsw_32
+|-
+|DS Shroom Ridge
+|my clipboard ate this one
+|-
+|DS Waluigi Pinball
+|Cnsw_24
+|-
+|Wii Coconut Mall
+|Cnsw_14
+|-
+|Wii DK Summit
+|Cnsw_42
+|-
+|Wii Koopa Cape
+|Cnsw_52
+|-
+|Wii Maple Treeway
+|Cnsw_62
+|-
+|Wii Moonview Highway
+|Cnsw_63
+|-
+|Wii Mushroom Gorge
+|Cnsw_27
+|-
+|Wii Rainbow Road
+|Cnsw_68
+|-
+|3DS Rainbow Road
+|Cnsw_38
+|-
+|3DS Rock Rock Mountain
+|Cnsw_34
+|-
+|3DS Rosalina's Ice World
+|Cnsw_67
+|-
+|3DS Toad Circuit 
+|Cnsw_12
+|-
+|Tour Paris Promenade
+|Cnsw_11
+|-
+|Tour Tokyo Blur
+|Cnsw_15
 |-
 |Ninja Hideaway
 |Cnsw_18
@@ -141,23 +212,8 @@ Characters have both a long filename (e.g. in the Drivers folder) and a shortene
 |Tour New York Minute
 |Cnsw_21
 |-
-|SNES Mario Circuit 3
-|Cnsw_22
-|-
-|N64 Kalmari Desert
-|Cnsw_23
-|-
-|DS Waluigi Pinball
-|Cnsw_24
-|-
 |Tour Sydney Sprint
 |Cnsw_25
-|-
-|GBA Snow Land
-|Cnsw_26
-|-
-|Wii Mushroom Gorge
-|Cnsw_27
 |-
 |Sky-High Sundae
 |Cnsw_28
@@ -165,35 +221,14 @@ Characters have both a long filename (e.g. in the Drivers folder) and a shortene
 |Tour London Loop
 |Cnsw_31
 |-
-|GBA Boo Lake
-|Cnsw_33
-|-
-|3DS Rock Rock Mountain
-|Cnsw_34
-|-
-|Wii Maple Treeway
-|Cnsw_62
-|-
 |Tour Berlin Byways
 |Cnsw_35
-|-
-|DS Peach Gardens
-|Cnsw_32
 |-
 |Merry Mountain
 |Cnsw_37
 |-
-|3DS Rainbow Road
-|Cnsw_38
-|-
 |Tour Amsterdam Drift
 |Cnsw_41
-|-
-|GBA Riverside Park
-|Cnsw_47
-|-
-|Wii DK Summit
-|Cnsw_42
 |-
 |Yoshi's Island
 |Cnsw_44
@@ -201,23 +236,11 @@ Characters have both a long filename (e.g. in the Drivers folder) and a shortene
 |Tour Bangkok Rush
 |Cnsw_55
 |-
-|DS Mario Circuit
-|Cnsw_43
-|-
-|GCN Waluigi Stadium
-|Cnsw_36
-|-
 |Tour Singapore Speedway
 |Cnsw_45
 |-
 |Tour Athens Dash
 |Cnsw_65
-|-
-|GCN Daisy Crusier
-|Cnsw_46
-|-
-|Wii Moonview Highway
-|Cnsw_63
 |-
 |Squeaky Clean Sprint
 |Cnsw_58
@@ -225,20 +248,11 @@ Characters have both a long filename (e.g. in the Drivers folder) and a shortene
 |Tour Los Angeles Laps
 |Cnsw_48
 |-
-|GBA Sunset Wilds
-|Cnsw_53
-|-
-|Wii Koopa Cape
-|Cnsw_52
-|-
 |Tour Vancouver Velocity
 |Cnsw_61
 |-
 |Tour Rome Avanti
 |Cnsw_54
-|-
-|GCN DK Mountain
-|Cnsw_56
 |-
 |Wii Daisy Circuit
 |Cnsw_66
@@ -248,13 +262,4 @@ Characters have both a long filename (e.g. in the Drivers folder) and a shortene
 |-
 |Tour Madrid Drive
 |Cnsw_51
-|-
-|3DS Rosalina's Ice World
-|Cnsw_67
-|-
-|SNES Bowser Castle 3
-|Cnsw_57
-|-
-|Wii Rainbow Road
-|Cnsw_68
 |}
