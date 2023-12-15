@@ -13,6 +13,10 @@ Tool for preparing custom course models for use in Mario Kart 8
 Modelling software (used to create courses, characters etc.)
 - Switch Toolbox ([download](https://github.com/KillzXGaming/Switch-Toolbox/releases)) \
 Tool for viewing and editing multiple Nintendo file formats
+- MSBT Editor Reloaded ([download](https://github.com/IcySon55/3DLandMSBTeditor/releases/latest)) \
+Tool for editing MSBT language files
+- BIN Editor ([download](https://gitlab.com/Syroot/NintenTools/MarioKart8/uploads/04c6d4a4f907666c01fd27727673b386/bin_editor_2.1.1.zip)) \
+Tool for editing character/kart stats and item probabilities
 
 Planned pages:
 
