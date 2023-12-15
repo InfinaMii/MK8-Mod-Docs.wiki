@@ -1,113 +1,355 @@
-Below is a list of all file names in Mario Kart 8 + Mario Kart 8 Deluxe.
+Below is a list of all file names in Mario Kart 8 / Mario Kart 8 Deluxe:
+
+Files in Mario Kart 8 commonly tend to use their Japanese names rather than English ones.
+
+A good example would be Toad's Turnpike - Toad's japanese name is "Kinopio", and the track is called "Kinopio Highway".
 
 == Characters ==
 Characters have both a long filename (e.g. in the Drivers folder) and a shortened filename (e.g. emblems).
-<br><br>
+
+Characters added in the Booster Course Pass have two long filenames, one used in the Drivers folder (e.g. DrvChr02) and one used for their UI (e.g. Kameck)
+
+=== Main Characters ===
 
 {|
-! Name (English)
-! Long Filename
-! Shortened Filename
+!Name (English)
+!Long Filename
+!Shortened Filename
 |-
-| Mario
-| Mario
-| Mro
+|Mario
+|Mario
+|Mro
 |-
-| Baby Mario
-| BbMario
-| MroB
+|Baby Mario
+|BbMario
+|MroB
 |-
-| Metal Mario
-| MetalMario
-| MroM
+|Metal Mario
+|MetalMario
+|MroM
 |-
-| Gold Mario
-| GoldMario
-| MroM
+|Gold Mario
+|GoldMario
+|MroM
 |-
-| Tanooki Mario
-| TanukiMario
-| MroT
+|Tanooki Mario
+|TanukiMario
+|MroT
 |-
-| Luigi
-| Luigi
-| Lig
+|Luigi
+|Luigi
+|Lig
 |-
-| Baby Luigi
-| BbLuigi
-| LigB
+|Baby Luigi
+|BbLuigi
+|LigB
 |-
-| Peach
-| Peach (+ PeachSuit)
-| Pch
+|Peach
+|Peach (+ PeachSuit)
+|Pch
 |-
-| Baby Peach
-| BbPeach
-| PchB
+|Baby Peach
+|BbPeach
+|PchB
 |-
-| Pink Gold Peach
-| MetalPeach (+ MetalPeachSuit)
-| PchG
+|Pink Gold Peach
+|MetalPeach (+ MetalPeachSuit)
+|PchG
 |-
-| Cat Peach
-| CatPeach
-| PchC
+|Cat Peach
+|CatPeach
+|PchC
 |-
-| Daisy
-| Daisy (+ DaisySuit)
-| Dsy
+|Daisy
+|Daisy (+ DaisySuit)
+|Dsy
 |-
-| Baby Daisy
-| BbDaisy
-| DsyB
+|Baby Daisy
+|BbDaisy
+|DsyB
 |-
-| Rosalina
-| Rosetta (+ RosettaSuit)
-| Rst
+|Rosalina
+|Rosetta (+ RosettaSuit)
+|Rst
 |-
-| Baby Rosalina
-| BbRosetta
-| RstB
+|Baby Rosalina
+|BbRosetta
+|RstB
 |-
-| Wario
-| Wario
-| Wro
+|Wario
+|Wario
+|Wro
 |-
-| Waluigi
-| Waluigi
-| Wlg
+|Waluigi
+|Waluigi
+|Wlg
 |-
-| Yoshi
-| Yoshi (+ Yoshi_Tex00-08)
-| Ysi (00-08)
+|Yoshi
+|Yoshi (+ Yoshi_Tex00-08)
+|Ysi (00-08)
 |-
-| Toad
-| Kinopio
-| Kno
+|Toad
+|Kinopio
+|Kno
 |-
-| Toadette
-| Kinopico
-| Knc
+|Toadette
+|Kinopico
+|Knc
 |-
-| Shy Guy
-| Heyho (+ Heyho_Tex00-08)
-| Hyh
+|Shy Guy
+|Heyho (+ Heyho_Tex00-08)
+|Hyh
 |-
-| Donkey Kong
-| DK
-| Dkg
+|Donkey Kong
+|DK
+|Dkg
 |-
-| Bowser
-| Koopa
-| Kop
+|Bowser
+|Koopa
+|Kop
 |-
-| Dry Bowser
-| HoneKoopa
-| KopB
+|Dry Bowser
+|HoneKoopa
+|KopB
 |-
-| Bowser Jr
-| KoopaJr
-| KopJ
+|Bowser Jr
+|KoopaJr
+|KopJ
+|-
+|Koopa Troopa
+|Nokonoko
+|Nok
+|-
+|Dry Bones
+|Karon
+|Krn
+|-
+|Lemmy
+|Lemmy
+|Lmy
+|-
+|Larry
+|Larry
+|Lry
+|-
+|Wendy
+|Wendy
+|Wdy
+|-
+|Ludwig
+|Ludwig
+|Ldw
+|-
+|Iggy
+|Iggy
+|Igy
+|-
+|Roy
+|Roy
+|Roy
+|-
+|Morton
+|Morton
+|Mtn
+|-
+|Lakitu
+|Jugem
+|Jgm
+|-
+|King Boo
+|KingTeresa
+|Ktr
+|-
+|Birdo
+|DrvChr01 / Catherine (+ DrvChr01_Tex00-08)
+|Dch01 (+ 00-08)
+|-
+|Kamek
+|DrvChr02 / Kameck
+|Dch02
+|-
+|Petey Pirahna
+|DrvChr03 / BossPakkun
+|Dch03
+|-
+|Wiggler
+|DrvChr04 / Hanachan
+|Dch04
+|-
+|Diddy Kong
+|DrvChr05 / DiddyKong
+|Dch05
+|-
+|Funky Kong
+|DrvChr06 / FK
+|Dch06
+|-
+|Peachette
+|DrvChr07 / Kinopeach (+ DrvChr07Suit)
+|Dch07
+|-
+|Pauline
+|DrvChr08 / Pauline (+ DrvChr08Suit)
+|Dch08
+|-
+|Villager (Boy)
+|AnimalBoyA
+|Mrb
+|-
+|Villager (Girl)
+|AnimalGirlA
+|Mrg
+|-
+|Isabelle
+|Shizue
+|Shz
+|-
+|Link
+|Link
+|Lnk
+|-
+|Link (Breath of the Wild)
+|LinkBOTW
+|LnkB
+|-
+|Inkling Girl
+|SplatoonGirl (+ SplatoonGirl_Tex00-02)
+|Spg (00-02)
+|-
+|Inkling Boy
+|SplatoonBoy (+ SplatoonBoy_Tex00-02)
+|Spb (00-02)
+|}
+
+=== Mii Suits ===
+
+All Miis share the shortened filename of "Mii", with kart textures 00-11 for each mii color (this only applies when using the Normal Suit, all other suits use another driver's kart texture)
+
+
+Most Mii Suits based on other characters append the character's shortened filename to "Mii" (e.g. the Mario Suit would be MiiMro), with the exception of suits added in Update 3.0.0 of Mario Kart 8 Deluxe which are instead appended to "DrvMii".
+
+This also applies to most suits that don't mention the series' protagonist by name, e.g. the Varia Suit is MiiSms (for Samus).
+
+{|
+!Name (English)
+!Long Filename
+|-
+|Normal Suit
+|MiiF / MiiM
+|-
+|Mario Suit
+|MiiMro
+|-
+|Luigi Suit
+|MiiLig
+|-
+|Peach Suit
+|MiiPch
+|-
+|Yoshi Suit
+|MiiYsi
+|-
+|Donkey Kong Suit
+|MiiDkg
+|-
+|Hylian Suit
+|MiiLnk
+|-
+|Captain Falcon Suit
+|MiiFlc
+|-
+|Kirby Suit
+|MiiKby
+|-
+|Varia Suit
+|MiiSms
+|-
+|Fox Suit
+|MiiFox
+|-
+|Toad Suit
+|MiiKno
+|-
+|Bowser Suit
+|MiiKop
+|-
+|Wario Suit
+|MiiWro
+|-
+|Rosalina Suit
+|MiiRst
+|-
+|Pikmin Suit
+|MiiPkm
+|-
+|Animal Crossing Suit
+|MiiMrb
+|-
+|Mega Man Suit
+|MiiMgm
+|-
+|PAC-MAN Suit
+|MiiPac
+|-
+|Sonic Suit
+|MiiSnk
+|-
+|Inkling Suit
+|MiiSpl
+|-
+|Daisy Suit
+|MiiDis
+|-
+|? Block Suit
+|DrvMiiHatenablock
+|-
+|Castle Suit
+|DrvMiiToride
+|-
+|Toadette Suit
+|DrvMiiKinopico
+|-
+|Dry Bowser Suit
+|DrvMiiHoneKoopa
+|-
+|Chain Chomp Suit
+|DrvMiiWanwan
+|-
+|Cheep Cheep Suit
+|DrvMiiPukupuku
+|-
+|Dolphin Suit
+|DrvMiiLifton
+|-
+|Pokey Suit
+|DrvMiiSambo
+|-
+|Blooper Suit
+|DrvMiiGesso
+|-
+|Koopa Clown Car Suit
+|DrvMiiKClown
+|-
+|Para-Biddybud Suit
+|DrvMiiPataW
+|-
+|Ice Cream Suit
+|DrvMiiIce
+|-
+|Birdo Suit
+|DrvMiiCatherine
+|-
+|Petey Pirahna Suit
+|DrvMiiBossPakkun
+|-
+|Wiggler Suit
+|DrvMiiHanachan
+|-
+|Goomba Suit
+|DrvMiiKuribo
+|-
+|Moo Moo Suit
+|DrvMiiCow
 |}
 
 == Courses ==
@@ -117,9 +359,9 @@ These are sorted by game, then alphabetically
 === Base Game (+ Wii U DLC) ===
 
 {|
-! Prefix
-! Name (English)
-! Filename
+!Prefix
+!Name (English)
+!Filename
 |-
 |
 |Animal Crossing
@@ -316,9 +558,9 @@ These are sorted by game, then alphabetically
 
 === Booster Course Pass ===
 {|
-! Prefix
-! Name (English)
-! Filename
+!Prefix
+!Name (English)
+!Filename
 |-
 |
 |Merry Mountain
@@ -516,9 +758,9 @@ These are sorted by game, then alphabetically
 === Battle Courses===
 
 {|
-! Prefix
-! Name (English)
-! Filename
+!Prefix
+!Name (English)
+!Filename
 |-
 |
 |Battle Stadium
