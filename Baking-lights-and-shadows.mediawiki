@@ -4,13 +4,13 @@ original guide by rodmjorgeh [https://docs.google.com/document/d/1TxgjOsM3FAJb-P
 In order for this to work, you must download an older version of blender.
 
 * [https://www.blender.org/download/lts/3-3/ Blender 3.3 (Long-Term Support)]
-
 * [https://www.blender.org/download/releases/3-4/ Blender 3.4]
 
 BLENDER 3.5 AND ABOVE WILL NOT WORK!
 
-Before completing this guide, it is expected that you have basic knowledge of 3D modelling and use of Blender.
-now write something about tutorials here
+Before completing this guide, it is expected that you have basic knowledge of 3D modelling and use of Blender (e.g. UV editing).
+<br>
+Some useful tutorials can be found [https://github.com/InfinaMii/MK8-Mod-Docs/wiki/Useful-Tutorials here].
 
 == Introduction ==
 === What is baking?===
@@ -29,9 +29,34 @@ In order to create these bake maps, we need to create a UV Map for the objects i
 === What is the point of baking? ===
 
 Performing real-time calculations for lighting, even if it takes less work to set up, take a lot of power and have a negative effect on the game's performance. Mario Kart 8 instead takes advantage of baking its lighting into textures, so lighting doesn't need to be calculated for large static parts of the course. This leaves only moving objects, such as racers and other course obstacles, which need to have their lighting calculated.
+<br>
 Because of this, baking your lighting and shadows well has a huge impact on how good your course will look.
 
-=== Additional info ===
+== Project Setup ==
 
-For this guide we will be baking Battle Stadium from Mario Kart 8; if we can get it looking as good as it does in the original game, we have won!
-// rewrite this section infina you made it weird (also finish it pls)
+=== What will we be doing? ===
+
+For this guide we will be baking Battle Stadium from Mario Kart 8 Deluxe.
+<br>
+If we can get it looking as good as it does in the base game, then we have won, right?
+<br>
+Feel free to choose another course if you don't own Deluxe or would like to use something different.
+<br><br>
+
+We will also be changing the time of day to sunset, as this would require us to rebake the shadow and light maps (since the sun shoots at a more horizontal angle and the sky is more orange/purple rather than the blue we see during daytime.)
+<br>
+Stadium courses also have a lot of lights and emission textures, so we can learn more about light maps in the process.
+<br>
+Ambient occlusion doesn't really need to be rebaked since we haven't moved or modified any objects, but since the point of this guide is to teach you everything about baking we will do it anyways.
+
+=== Getting Started ===
+
+To begin with, we will load our model into a new Blender scene.
+==== Exporting a course from Track Studio ====
+If you are baking a course from Mario Kart 8, open its course_model.szs file.
+<div>
+You can then expand the "Models" folder, right-click on its contents, and export them as a .dae file.
+<div>
+When exporting a model it will also export every texture that it uses, so MAKE SURE TO CREATE A NEW FOLDER!
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/ef2da25b-d3e9-43f2-97e4-7af37574bff3]]
