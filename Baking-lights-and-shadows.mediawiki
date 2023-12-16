@@ -1,0 +1,37 @@
+original guide by rodmjorgeh [https://docs.google.com/document/d/1TxgjOsM3FAJb-PnugwJeyd33MfTGPEtHCFolKVaIGHs/edit#heading=h.rnf7ea7vshru here]
+
+== Important Info ==
+In order for this to work, you must download an older version of blender.
+
+* [https://www.blender.org/download/lts/3-3/ Blender 3.3 (Long-Term Support)]
+
+* [https://www.blender.org/download/releases/3-4/ Blender 3.4]
+
+BLENDER 3.5 AND ABOVE WILL NOT WORK!
+
+Before completing this guide, it is expected that you have basic knowledge of 3D modelling and use of Blender.
+now write something about tutorials here
+
+== Introduction ==
+=== What is baking?===
+Put simply, baking is storing information from a 3D mesh onto a 2D texture.
+This can range from normal baking (which stores surface details as directions) to shadow baking (which stores lights as a value from 0 to 1).
+For this guide, we will be baking three things:
+*Shadows
+**These are stored as a value from 0 (black) to 1 (white), which is determined by how much sunlight part of an object is recieving
+*Ambient Occlusion
+**Similar to shadows, however stores how exposed to the environment part of an object is (for example, the texture would get darker where an object touches the wall)
+*Light Map
+**Colored textures that includes every light (besides the sun) that affects an object
+
+In order to create these bake maps, we need to create a UV Map for the objects in our scene. This will lay out all of our objects' faces on a UV texture, where we will have to rearrange some of them to get them how we want.
+
+=== What is the point of baking? ===
+
+Performing real-time calculations for lighting, even if it takes less work to set up, take a lot of power and have a negative effect on the game's performance. Mario Kart 8 instead takes advantage of baking its lighting into textures, so lighting doesn't need to be calculated for large static parts of the course. This leaves only moving objects, such as racers and other course obstacles, which need to have their lighting calculated.
+Because of this, baking your lighting and shadows well has a huge impact on how good your course will look.
+
+=== Additional info ===
+
+For this guide we will be baking Battle Stadium from Mario Kart 8; if we can get it looking as good as it does in the original game, we have won!
+// rewrite this section infina you made it weird (also finish it pls)
