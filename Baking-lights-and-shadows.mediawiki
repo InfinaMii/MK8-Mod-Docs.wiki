@@ -59,4 +59,13 @@ You can then expand the "Models" folder, right-click on its contents, and export
 <div>
 When exporting a model it will also export every texture that it uses, so MAKE SURE TO CREATE A NEW FOLDER!
 
-[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/ef2da25b-d3e9-43f2-97e4-7af37574bff3]]
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/ef2da25b-d3e9-43f2-97e4-7af37574bff3.png]]
+
+If you are NOT using a model from Track Studio, export your track model as a .dae file by going to File > Export > Collada (.dae).
+<div> This is for two reasons:
+*Changes made to the bake model (including crashes/corruptions) don't affect our main file
+*Things such as transforms and modifiers all get applied automatically
+
+You can now create a new scene and import your model by going to File > Import > Collada (.dae) and selecting your model file.
+<div> We can also delete the default cube model, camera and light as we won't be using these.
