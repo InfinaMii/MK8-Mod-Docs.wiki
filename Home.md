@@ -1,9 +1,6 @@
 ## Welcome to the Mario Kart 8 Modding wiki!
 This page includes guides and tutorials to help you you create your own mods for Mario Kart 8 and Mario Kart 8 Deluxe.
 
-The wiki is currently incomplete, see the sidebar for the pages that currently exist.
-To contribute to the wiki see [here](Contributing).
-
 ### Important Software
 - Template Software Formatting ([download](https://)) ([website](https://)) \
 This isn't a real software (copy+paste to add a new item to the list)
