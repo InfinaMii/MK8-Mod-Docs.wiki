@@ -52,11 +52,13 @@ Ambient occlusion doesn't really need to be rebaked since we haven't moved or mo
 === Getting Started ===
 
 To begin with, we will load our model into a new Blender scene.
-==== Exporting a course from Track Studio ====
+
+==== Exporting our course into a new scene ====
+
 If you are baking a course from Mario Kart 8, open its course_model.szs file.
-<div>
+<br>
 You can then expand the "Models" folder, right-click on its contents, and export them as a .dae file.
-<div>
+<br>
 When exporting a model it will also export every texture that it uses, so MAKE SURE TO CREATE A NEW FOLDER!
 
 
@@ -68,4 +70,77 @@ If you are NOT using a model from Track Studio, export your track model as a .da
 *Things such as transforms and modifiers all get applied automatically
 
 You can now create a new scene and import your model by going to File > Import > Collada (.dae) and selecting your model file.
-<div> We can also delete the default cube model, camera and light as we won't be using these.
+<br>
+We can also delete the default cube model, camera and light as we won't be using these.
+<br>
+Make sure that the Clip Start and Clip End values in the View tab of the sidebar (opened by pressing N) are around 2m and 100000m respectively.
+
+Your scene should now look something like this:
+<div>
+- TODO: INSERT IMAGE -
+
+==== Changing viewport shading ====
+
+By pressing on the arrow to the right of the viewport shading modes, you will open a new menu where we can enable things such as textures.
+
+- TODO: INSERT IMAGE -
+
+This menu is pretty important, as we can view everything about the materials including reflections, normal maps, colors etc.
+<br>
+Rendered is what we’ll use to bake our maps, as this mode renders everything related to lighting such as the shadows and ambient occlusion.
+<br>
+For now though, we are going to stay on Solid as this allows us to see how the bake maps look under our UV Map without needing to import it to Track Studio.
+
+If everything looks too dark on Solid mode, click the sphere and select the lighting mode below.
+
+- TODO: INSERT IMAGE -
+
+=== Rendering settings ===
+
+==== Changing rendering engine ====
+
+In order to bake maps, we need to change our render engine.
+<br>
+By default your project will be using Eevee, but we need to change it to Cycles. On the right-hand side, go to Render Properties and choose Cycles under the Render Engine dropdown.
+
+- TODO: INSERT IMAGE -
+
+Make sure your viewport shading mode is NOT set to Rendered, otherwise this could cause Blender to freeze or lag.
+<br>
+Now there should be more options to choose from. If possible, choose GPU Compute under the Device dropdown. This will allow our bake to complete faster and provide better results.
+
+==== Sampling settings ====
+
+We are also going to reduce the sample count.
+<br>
+Beneath the Device dropdown should be a Sampling tab. The only options we need to look at right now are Viewport and Render. Viewport is what you will see when you enter Rendered mode, and Render is used when we bake textures.
+<br>
+We will change the "Max Samples" for both of these. For "Render" we will set it to 250, while for "Viewport" we will only use 50 as this is only so we can see how it will look - we don't need it to be the highest quality.
+<br>
+The Render Noise Threshold is fine for shadow and ambient occlusion maps, but for baking lightmaps we will change it to 0.005 under "Render" to get a cleaner bake texture.
+
+Your render properties should now look like this:
+
+- TODO: INSERT IMAGE -
+
+==== Light paths and bake settings ====
+
+Close the Sampling tab and open the Light Paths tab underneath it. We are only going to change one thing here - the Fast GI Approximation settings, which controls the strength of Ambient Occlusion.
+<br>
+Close all of the open tabs and check Fast GI Approximation. Under here, we are going to change the AO Distance. Mario Kart 8 uses a high value, so we are going to use 125m.
+<br>
+For nighttime courses, you may need to increase the AO distance to something from 150m - 200m. This is because shadows won't play as much of a role in them, so our Ambient Occlusion will need to do more of the work in order to show depth.
+
+
+Finally, scroll all the way down to the Bake tab. We will be using this a lot, so click the 8 dots on the right and drag this to the top.
+<br>
+For now, all we need to do here is to open the Margin tab and change the size to 4px.
+
+=== World properties ===
+
+Under the same menu, click this little icon:      . This is the World properties menu, which is basically a material specifically made for the environment. This includes sky color, which is what is needed for light maps.
+Under the Surface tab, there’s a color value which we can change. This color value should be roughly the same as the color of the skybox you’re going to use for your track. For example, turning Battle Stadium’s daytime into a sunset requires the sky color to be purple, because the skybox that is going to be used - the Animal Crossing (Autumn version) skybox - is mostly purple.
+
+In the same menu on the righ, click the red icon that looks like a planet.
+<br>
+This is the World menu, which allows us to change material properties for our environment. This includes our sky color which is needed for light maps.
