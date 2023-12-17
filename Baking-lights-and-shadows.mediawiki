@@ -77,13 +77,13 @@ Make sure that the Clip Start and Clip End values in the View tab of the sidebar
 
 Your scene should now look something like this:
 <div>
-- TODO: INSERT IMAGE -
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/a3afac94-8599-4ee8-a659-929d79185b5e.png]]
 
 ==== Changing viewport shading ====
 
 By pressing on the arrow to the right of the viewport shading modes, you will open a new menu where we can enable things such as textures.
 
-- TODO: INSERT IMAGE -
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/63eb9e91-f006-4aba-8745-707a1bd1d27a.png]]
 
 This menu is pretty important, as we can view everything about the materials including reflections, normal maps, colors etc.
 <br>
@@ -93,7 +93,7 @@ For now though, we are going to stay on Solid as this allows us to see how the b
 
 If everything looks too dark on Solid mode, click the sphere and select the lighting mode below.
 
-- TODO: INSERT IMAGE -
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/ee2df4a5-3a9e-43bd-92ca-3fd0ec4923e4.png]]
 
 === Rendering settings ===
 
@@ -103,7 +103,7 @@ In order to bake maps, we need to change our render engine.
 <br>
 By default your project will be using Eevee, but we need to change it to Cycles. On the right-hand side, go to Render Properties and choose Cycles under the Render Engine dropdown.
 
-- TODO: INSERT IMAGE -
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/74587f45-2029-4745-b45c-c81d1d67d6b6.png]]
 
 Make sure your viewport shading mode is NOT set to Rendered, otherwise this could cause Blender to freeze or lag.
 <br>
@@ -121,7 +121,7 @@ The Render Noise Threshold is fine for shadow and ambient occlusion maps, but fo
 
 Your render properties should now look like this:
 
-- TODO: INSERT IMAGE -
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/189cfac4-07c1-4013-832f-85a70fe37ff5.png]]
 
 ==== Light paths and bake settings ====
 
@@ -141,6 +141,71 @@ For now, all we need to do here is to open the Margin tab and change the size to
 Under the same menu, click this little icon:      . This is the World properties menu, which is basically a material specifically made for the environment. This includes sky color, which is what is needed for light maps.
 Under the Surface tab, there’s a color value which we can change. This color value should be roughly the same as the color of the skybox you’re going to use for your track. For example, turning Battle Stadium’s daytime into a sunset requires the sky color to be purple, because the skybox that is going to be used - the Animal Crossing (Autumn version) skybox - is mostly purple.
 
-In the same menu on the righ, click the red icon that looks like a planet.
+In the same menu on the right, click the red icon that looks like a planet.
 <br>
 This is the World menu, which allows us to change material properties for our environment. This includes our sky color which is needed for light maps.
+<br>
+Under the Surface tab, we are going to change the Color property to match the skybox we are going to use. To make Battle Stadium into a sunset track I will be using the Animal Crossing autumn skybox, so I will change the color to purple to match it.
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/00fcc681-940f-49fc-bc8c-7d56a5e47bf2.png]]
+
+We also need to set the Strength property very low - around 0.05 for daytime and 0.02 for nighttime.
+<br>
+The reason for this is that leaving the value at 1.00 makes everything really bright, and in Mario Kart 8 the shadows become almost invisible.
+<br>
+Leaving just a smidge of color makes the shadows brighter and more inline with the environment while still being clearly visible to the player.
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/8e4ceb43-0417-4eb4-86bc-db22989bac23.png]]
+
+See how it’s easier to see the pixels in the shadows on the right (no lightmap) and harder to see the actual texture?
+
+=== Sun settings ===
+
+We still need some light shining through the scene, so let’s add a Sun. Before doing that, it’s best if you organize your stuff by Collections if it isn’t already. On the top right, right-click on Scene Collection > New Collection, and put all the objects in your track there. 
+Now, we add the Sun by pressing Shift + A > Light > Sun. Some new options will pop up on the menu on the right, but first, let’s choose the rotation the Sun will shine. Click on this icon        which is Object Properties, and choose an angle you’d find fitting for the course. Since, for this guide, it’s supposed to be sunset, the Rotation X/Y value needs to be higher than usual. You can also just select the yellow circle that appears with the Sun object and move it around, although I find it harder to work with.
+
+We still need some light in our scene to create shadows, so let's add a Sun.
+<br>
+First, make sure that your course is in its own collection. If you imported it into a new scene it should already be like this. If not, right click on the Scene Collection in the top right and select "New Collection". You can then press A to select all objects and drag them into this collection.
+<br>
+Make sure to select the scene collection first, then press the Add tab at the top of your viewport (or press Shift+A) and go to Light > Sun
+<br>
+We will now change the direction the sun shines. Open the Object Properties window (the orange square icon on the right) and choose a rotation that fits with your course. Since we are making our track sunset, the X and Y rotation will need to be further from 0 than usual so that we get longer shadows.
+
+With the sun object selected you should have a green lightbulb icon beneath the Object Properties tab. This is where we can change settings for our light.
+<br>
+Let's change the color of our sun. We will choose a warmer orange color to match our sunset skybox, but you can also choose a colder color if it fits better with your track (for example, nighttime or midday).
+<br>
+We also need to change the Angle value. This determines how blurry shadows will be the further away they are from the sun. In Mario Kart 8, this value would be roughly 10º.
+
+=== Additional lighting ===
+
+If you feel like you need to throw in more lights in the scene, go for it!
+<br>
+Make sure you create a separate collection to store these in, however, as we will need to hide them when baking shadows. Shadow bakes only include the sun, all other lights a will be baked as part of your lightmap.
+<br>
+Don't be afraid to go with high values for the strength of these lights, as course models are so big that you might need to reach megawatts (MW in order for it to be visible on your bake map.
+
+==== Emission textures ====
+
+Some Mario Kart 8 models also have emission models attached to them. This is most commonly used for things like dash panels, monitors, and blue lines on anti-gravity roads.
+<br>
+These might not appear in Blender when you import your model, so make sure the texture is attached to your material's emission node in the Material Properties window.
+<br>
+You can also mess with the Emission Strength for brighter bakes. I like to go with 35.00 most of the time.
+
+Less common are Transmission textures. These are used for things like fabric, where light passes through some of it.
+<br>
+This should also be plugged into the Emission node (but with less strength), as well as the Transmission node.
+
+== Baking ==
+
+Now that we've set up our scene, we can finally begin the process of baking.
+
+=== Image texture ===
+
+In order for our bakes to appear, we need to create an image where it can store its information.
+<br>
+This is done through material nodes. At the top of your Blender window there are a lot of tabs such as "Layout", "Modelling" and "Sculpting". Right now, we need to go to "Shading". Here your model may appear grey or not be visible, so you will have to repeat some of the steps in Getting Started.
+
+Under the node menu, press Shift + A > Texture > Image Texture and click on New. A New Image prompt will pop up. Here you get to choose the size of the bake image. The most common is 4K (4096x4096) and other powers of 2, but don’t be afraid of choosing odd numbers. Do whatever you want, really, just make sure it’s higher than 1k for better baking quality.
