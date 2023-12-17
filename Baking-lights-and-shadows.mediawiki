@@ -1,6 +1,8 @@
 original guide by rodmjorgeh [https://docs.google.com/document/d/1TxgjOsM3FAJb-PnugwJeyd33MfTGPEtHCFolKVaIGHs/edit#heading=h.rnf7ea7vshru here]
 
-== Important Info ==
+TODO: Add more images, improve line spacing and formatting, finish writing all relevant info, add images for icons (if possible)
+
+= Important Info =
 In order for this to work, you must download an older version of blender.
 
 * [https://www.blender.org/download/lts/3-3/ Blender 3.3 (Long-Term Support)]
@@ -12,8 +14,8 @@ Before completing this guide, it is expected that you have basic knowledge of 3D
 <br>
 Some useful tutorials can be found [https://github.com/InfinaMii/MK8-Mod-Docs/wiki/Useful-Tutorials here].
 
-== Introduction ==
-=== What is baking?===
+= Introduction =
+== What is baking? ==
 Put simply, baking is storing information from a 3D mesh onto a 2D texture.
 This can range from normal baking (which stores surface details as directions) to shadow baking (which stores lights as a value from 0 to 1).
 For this guide, we will be baking three things:
@@ -26,22 +28,22 @@ For this guide, we will be baking three things:
 
 In order to create these bake maps, we need to create a UV Map for the objects in our scene. This will lay out all of our objects' faces on a UV texture, where we will have to rearrange some of them to get them how we want.
 
-=== What is the point of baking? ===
+== What is the point of baking? ==
 
 Performing real-time calculations for lighting, even if it takes less work to set up, take a lot of power and have a negative effect on the game's performance. Mario Kart 8 instead takes advantage of baking its lighting into textures, so lighting doesn't need to be calculated for large static parts of the course. This leaves only moving objects, such as racers and other course obstacles, which need to have their lighting calculated.
 <br>
 Because of this, baking your lighting and shadows well has a huge impact on how good your course will look.
 
-== Project Setup ==
+= Project Setup =
 
-=== What will we be doing? ===
+== What will we be doing? ==
 
 For this guide we will be baking Battle Stadium from Mario Kart 8 Deluxe.
 <br>
 If we can get it looking as good as it does in the base game, then we have won, right?
 <br>
 Feel free to choose another course if you don't own Deluxe or would like to use something different.
-<br><br>
+<br>
 
 We will also be changing the time of day to sunset, as this would require us to rebake the shadow and light maps (since the sun shoots at a more horizontal angle and the sky is more orange/purple rather than the blue we see during daytime.)
 <br>
@@ -49,11 +51,11 @@ Stadium courses also have a lot of lights and emission textures, so we can learn
 <br>
 Ambient occlusion doesn't really need to be rebaked since we haven't moved or modified any objects, but since the point of this guide is to teach you everything about baking we will do it anyways.
 
-=== Getting Started ===
+== Getting Started ==
 
 To begin with, we will load our model into a new Blender scene.
 
-==== Exporting our course into a new scene ====
+=== Exporting our course into a new scene ===
 
 If you are baking a course from Mario Kart 8, open its course_model.szs file.
 <br>
@@ -64,7 +66,7 @@ When exporting a model it will also export every texture that it uses, so MAKE S
 
 [[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/ef2da25b-d3e9-43f2-97e4-7af37574bff3.png]]
 
-If you are NOT using a model from Track Studio, export your track model as a .dae file by going to File > Export > Collada (.dae).
+If you are NOT using a model from Track Studio, export your course model as a .dae file by going to File > Export > Collada (.dae).
 <div> This is for two reasons:
 *Changes made to the bake model (including crashes/corruptions) don't affect our main file
 *Things such as transforms and modifiers all get applied automatically
@@ -79,9 +81,11 @@ Your scene should now look something like this:
 <div>
 [[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/a3afac94-8599-4ee8-a659-929d79185b5e.png]]
 
-==== Changing viewport shading ====
+=== Changing viewport shading ===
 
 By pressing on the arrow to the right of the viewport shading modes, you will open a new menu where we can enable things such as textures.
+<br>
+Select Texture under the color options, and your model should have its textures restored!
 
 [[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/63eb9e91-f006-4aba-8745-707a1bd1d27a.png]]
 
@@ -95,9 +99,9 @@ If everything looks too dark on Solid mode, click the sphere and select the ligh
 
 [[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/ee2df4a5-3a9e-43bd-92ca-3fd0ec4923e4.png]]
 
-=== Rendering settings ===
+== Rendering settings ==
 
-==== Changing rendering engine ====
+=== Changing rendering engine ===
 
 In order to bake maps, we need to change our render engine.
 <br>
@@ -109,7 +113,7 @@ Make sure your viewport shading mode is NOT set to Rendered, otherwise this coul
 <br>
 Now there should be more options to choose from. If possible, choose GPU Compute under the Device dropdown. This will allow our bake to complete faster and provide better results.
 
-==== Sampling settings ====
+=== Sampling settings ===
 
 We are also going to reduce the sample count.
 <br>
@@ -123,7 +127,7 @@ Your render properties should now look like this:
 
 [[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/189cfac4-07c1-4013-832f-85a70fe37ff5.png]]
 
-==== Light paths and bake settings ====
+=== Light paths and bake settings ===
 
 Close the Sampling tab and open the Light Paths tab underneath it. We are only going to change one thing here - the Fast GI Approximation settings, which controls the strength of Ambient Occlusion.
 <br>
@@ -135,17 +139,16 @@ For nighttime courses, you may need to increase the AO distance to something fro
 Finally, scroll all the way down to the Bake tab. We will be using this a lot, so click the 8 dots on the right and drag this to the top.
 <br>
 For now, all we need to do here is to open the Margin tab and change the size to 4px.
+<br>
+We should also change the Type to Adjacent Faces.
 
-=== World properties ===
-
-Under the same menu, click this little icon:      . This is the World properties menu, which is basically a material specifically made for the environment. This includes sky color, which is what is needed for light maps.
-Under the Surface tab, there’s a color value which we can change. This color value should be roughly the same as the color of the skybox you’re going to use for your track. For example, turning Battle Stadium’s daytime into a sunset requires the sky color to be purple, because the skybox that is going to be used - the Animal Crossing (Autumn version) skybox - is mostly purple.
+== World properties ==
 
 In the same menu on the right, click the red icon that looks like a planet.
 <br>
 This is the World menu, which allows us to change material properties for our environment. This includes our sky color which is needed for light maps.
 <br>
-Under the Surface tab, we are going to change the Color property to match the skybox we are going to use. To make Battle Stadium into a sunset track I will be using the Animal Crossing autumn skybox, so I will change the color to purple to match it.
+Under the Surface tab, we are going to change the Color property to match the skybox we are going to use. To make Battle Stadium to sunset I will be using the Animal Crossing autumn skybox, so I will change the color to purple to match it.
 
 [[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/00fcc681-940f-49fc-bc8c-7d56a5e47bf2.png]]
 
@@ -159,10 +162,7 @@ Leaving just a smidge of color makes the shadows brighter and more inline with t
 
 See how it’s easier to see the pixels in the shadows on the right (no lightmap) and harder to see the actual texture?
 
-=== Sun settings ===
-
-We still need some light shining through the scene, so let’s add a Sun. Before doing that, it’s best if you organize your stuff by Collections if it isn’t already. On the top right, right-click on Scene Collection > New Collection, and put all the objects in your track there. 
-Now, we add the Sun by pressing Shift + A > Light > Sun. Some new options will pop up on the menu on the right, but first, let’s choose the rotation the Sun will shine. Click on this icon        which is Object Properties, and choose an angle you’d find fitting for the course. Since, for this guide, it’s supposed to be sunset, the Rotation X/Y value needs to be higher than usual. You can also just select the yellow circle that appears with the Sun object and move it around, although I find it harder to work with.
+== Sun settings ==
 
 We still need some light in our scene to create shadows, so let's add a Sun.
 <br>
@@ -170,15 +170,15 @@ First, make sure that your course is in its own collection. If you imported it i
 <br>
 Make sure to select the scene collection first, then press the Add tab at the top of your viewport (or press Shift+A) and go to Light > Sun
 <br>
-We will now change the direction the sun shines. Open the Object Properties window (the orange square icon on the right) and choose a rotation that fits with your course. Since we are making our track sunset, the X and Y rotation will need to be further from 0 than usual so that we get longer shadows.
+We will now change the direction the sun shines. Open the Object Properties window (the orange square icon on the right) and choose a rotation that fits with your course. Since we are making our course at sunset, the X and Y rotation will need to be further from 0 than usual so that we get longer shadows.
 
 With the sun object selected you should have a green lightbulb icon beneath the Object Properties tab. This is where we can change settings for our light.
 <br>
-Let's change the color of our sun. We will choose a warmer orange color to match our sunset skybox, but you can also choose a colder color if it fits better with your track (for example, nighttime or midday).
+Let's change the color of our sun. We will choose a warmer orange color to match our sunset skybox, but you can also choose a colder color if it fits better with your course (for example, nighttime or midday).
 <br>
 We also need to change the Angle value. This determines how blurry shadows will be the further away they are from the sun. In Mario Kart 8, this value would be roughly 10º.
 
-=== Additional lighting ===
+== Additional lighting ==
 
 If you feel like you need to throw in more lights in the scene, go for it!
 <br>
@@ -186,7 +186,7 @@ Make sure you create a separate collection to store these in, however, as we wil
 <br>
 Don't be afraid to go with high values for the strength of these lights, as course models are so big that you might need to reach megawatts (MW in order for it to be visible on your bake map.
 
-==== Emission textures ====
+=== Emission textures ===
 
 Some Mario Kart 8 models also have emission models attached to them. This is most commonly used for things like dash panels, monitors, and blue lines on anti-gravity roads.
 <br>
@@ -198,14 +198,176 @@ Less common are Transmission textures. These are used for things like fabric, wh
 <br>
 This should also be plugged into the Emission node (but with less strength), as well as the Transmission node.
 
-== Baking ==
+= Baking =
 
 Now that we've set up our scene, we can finally begin the process of baking.
 
-=== Image texture ===
+== Image texture ==
 
 In order for our bakes to appear, we need to create an image where it can store its information.
 <br>
-This is done through material nodes. At the top of your Blender window there are a lot of tabs such as "Layout", "Modelling" and "Sculpting". Right now, we need to go to "Shading". Here your model may appear grey or not be visible, so you will have to repeat some of the steps in Getting Started.
+This is done through material nodes. At the top of your Blender window there are a lot of tabs such as "Layout", "Modelling" and "Sculpting". Right now, we need to go to "Shading". Here your model may appear grey or not be visible, so you will have to repeat some of the steps in [https://github.com/InfinaMii/MK8-Mod-Docs/wiki/Baking-lights-and-shadows#getting-started Getting Started].
+<br>
+We will mainly be using the menu at the bottom half of the screen, so you can drag it from the top make this window a bit larger. 
 
-Under the node menu, press Shift + A > Texture > Image Texture and click on New. A New Image prompt will pop up. Here you get to choose the size of the bake image. The most common is 4K (4096x4096) and other powers of 2, but don’t be afraid of choosing odd numbers. Do whatever you want, really, just make sure it’s higher than 1k for better baking quality.
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/8ab9931e-125f-4f1c-83c4-7c8fa6df2e57.png]]
+
+In this menu, press Add (Shift+A) > Texture > Image Texture and click on New. A New Image prompt will appear, where we get to choose the size of the bake image.
+<br>
+The most common size is 4K (4096x4096) or another power of 2, but any resolution should be fine as long as it's higher than 1k (1024x1024) so that the bake is a high enough quality.
+<br>
+Next, choose a name for the image. Let’s just call it Bake1 and hit OK.
+<br>
+Now for the annoying part - We have to repeat this for every material in our scene. Rather than creating an image this time, we can just select the drop-down to the left of the New button and find our Bake1 image.
+
+Make sure that, before you select a different object, the new image texture node we created is highlighted.
+<br>
+This is because when baking, it will automatically replace whichever image is selected - so if we don't highlight it, it could replace our model's texture instead.
+
+Now the mesh should've turned black. Don't worry - this is normal! This happens because when rendering in Solid mode, it will automatically use the selected image rather than the image attached to the Texture node.
+<br>
+This is why we used Solid mode rather than Material Preview earlier - it allows us to see our bakes directly in Blender and make sure everything looks right. If you want to see your textures again, you can switch to Material Preview mode.
+
+== UV Mapping ==
+
+Alright, we reached arguably the worst part about baking, so let’s go slowly step by step. Seriously, don’t rush this part.
+
+=== Adding a second UV Map ===
+
+First and foremost, we need a UV Map that can process our bake.
+<br>
+Back in the Layout view, select the tab with the green triangle. This will contain a lot of options, but the one we need to focus on is the UV Maps tab.
+<br>
+Once you expand this, you will see the object's UV Maps. If you're using your own model you will only see one option. Click the plus sign on the right, and rename the new UV map to "BakeMap".
+<br>
+If you already have more than one UV map (e.g. for double normal maps or alpha masks), move it to another slot - we need to make sure our bake map is always in the second slot.
+<br>
+If you're using a course from Mario Kart 8 there will be two options. For consistency, rename the second one to "BakeMap".
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/794115b3-dafc-4f85-86a5-b5cae847d3f0.png]]
+
+Now we need to do this to every single mesh. Make sure that for every mesh, our new UV map has the same name (in this case it's "BakeMap") and that it is highlighted.
+
+=== UV Unwrapping ===
+
+There are a lot of ways to go around this, but first we need to clarify a few things.
+
+While UV Unwrapping, any UV island (a connected group of faces) that is smaller than 1 pixel doesn't count towards baking and is left black. Make sure every island is large enough to bake.
+<br>
+If you feel like there are too many objects and faces to bake in one texture, don't worry - you can use more than bake texture.
+<br>
+Just make sure the ones you've selected have the exact same baking image. Storing objects with the same baking image in separate collections can help with this a ton.
+
+With this out of the way, read all of these options carefully to decide what will be best to suit your needs:
+
+==== Smart UV Projection ====
+
+Select every mesh with the same baking image and go to Edit Mode (press TAB), and select everything. Hit U > Smart UV Project. A small pop-up will appear, with additional settings. Island Margin is how separated each UV island will be. This shouldn’t be at 0, but also not too far off, so 0.001-0.005 is enough. Angle Limit depends on the type of mesh, but generally 30º is fine.
+
+Select every mesh with the same baking image and go to the UV Editing tab at the top. Click on the scene (right) and press A to select every face on your meshes.
+<br>
+Now press U (or go to UV > Unwrap) and select Smart UV Project. This should cause a window to appear where you can configure UV projection settings.
+<br>
+Change the Island Margin value. This shouldn't be at 0, but it also shouldn't be too big, so enter a value between 0.001 - 0.005.
+<br>
+Angle Limit depends on the type of mesh, but generally a value of 30º is fine.
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/e6636e99-6c36-43c0-9d08-09ebbbb15a07.png]]
+
+Press OK, and look at your UV window on the left.
+<div>
+It should look similar to this:
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/fcfdc5ac-8ea5-4d1f-90c1-c8da65c2490c.png]]
+
+Looks kinda jumbled up and messy, right? Don't worry, bakes are like that.
+<br>
+You can scale some of the island if you think they are too small, and check if they should be bigger or smaller using UV Sync Selection:
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/4d404897-1230-4142-8687-9ad04689b832.png]]
+
+This syncs your UV selection with your Edit Mode selection in the scene so you know which face is which.
+<br>
+You might need to repeat the Clip Start/End settings from [https://github.com/InfinaMii/MK8-Mod-Docs/wiki/Baking-lights-and-shadows#getting-started Getting Started] again in the scene view window on the right in order to see your meshes correctly.
+
+A different way to use UV Projection would be to do this per-object, rather than all at once. You can then place the UV islands wherever you like, and continue with the process until you've filled the whole image.
+<br>
+This process, although more tedious and time-consuming, gives you more control over what meshes get prioritised on the bake.
+
+==== UV Packer add-on ====
+
+The most common and most useful add-on for what we’re trying to do is UV Packer. It’s perfect because it’s free! You can download it here: UV-Packer for Blender. Follow the steps that the page provides to install the add-on successfully.
+After the installation, go on the UV Editor and press N. A menu will pop up on the right with a new UV-Packer tab. All you need to do is select the corresponding image size and a big enough padding, something like 8 should work, and hit Pack. This should give out a good arrangement of UV Islands, but as always, you can change however you please.
+
+If Blender's built-in tools aren't giving you what you want, you can install external add-ons to get what you need.
+
+The most common and useful add-on for what we're doing is UV Packer, which can be downloaded [https://www.uv-packer.com/blender/ here].
+<br>
+After installing, go to the UV editor window and press N. A menu should appear on the right, with a new "UV Packer" tab.
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/1a335e5a-7b8f-4418-940e-441e095965ab.png]]
+
+All we need to do is select the correct image size and large enough padding (something like 8 should work) and select "Pack". This should gibe a good arrangement of UV islands, but as always you can change these to your liking.
+
+The generated UV map should look similar to this:
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/d0a731dc-ae4d-4bd3-b1dd-49f5248692c1.png]]
+
+== Material additions ==
+
+Certain bakes require some material additions in order to make the bakes look nicer and more in-line with the base game.
+<br>
+Mario Kart 8 uses a different baking engine, so in order for us to recreate it in Blender we need to add a few more finishing touches:
+
+=== Shadow bake additions ===
+
+This one is minor, but definitely noticeable. It requires an additional bake and some extra work, so consider it optional.
+<br>
+In Mario Kart 8, walls catch less light than the ground, so shadow bakes are darker on walls even if the sun is shining in its direction.
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/4001bced-0c1f-4c7f-b4ee-02e929a977b7.png]]
+
+To achieve this look in Blender, we need to add some extra nodes in the Shading window and then bake the Diffuse (color) map.
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/8428eede-66be-410a-a765-b7ad9ba5b663.png]]
+
+This looks a bit overwhelming, so let's go through it step by step:
+* We start by adding a Geometry input and taking its Normal information, which gives us a colored map based on what direction it is facing. With this info, we can check if a face is the ground (faces pointing upwards will turn blue).
+* We give this to a Mapping node, which maps it into the mesh. Here we can control location, rotation and scale, where we will copy the rotation from our Sun's rotation.
+* Because blue is the color of the ground, we add a Separate Color node. This converts our Normal information into a greyscale texture where blue (the ground) turn white and everything else turns black.
+* We don't want our walls to be completely black, so we put this into a ColorRamp node. This maps black parts of the texture to the first color and white parts to the second color. I used a value of 0.25 for the first color, but if you want darker shadows on walls you can use something lower.
+* Finally, we connect this to the Base Color of our material, the same property we use for the textures.
+
+This will be used later when we bake Diffuse, and we will multiply it with our shadow map later in an image editing sofware to make the shadows darker on walls.
+
+=== Normal maps ===
+
+If your texture has normal maps, you'll need to apply them in the Shading tab.
+<br>
+This will affect all types of baking and make the normal maps pop more in-game.
+
+To do this, return to the Shading tab and add another Image Texture like we did to set up the bake map.
+<br>
+This time, select your normal map texture from the drop-down or open it if you haven't already added it to your model.
+<br>
+Add a Normal Map node by going to Add (Shift+A) > Vector > Normal Map, and drag your Image Texture's Color output into it. Then we can drag the Normal Map's output into our material's Normal parameter.
+<br>
+Feel free to change the Strength values if you feel like it needs more depth.
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/acbfa5aa-417e-41de-82f5-eb5156ecc0be]]
+
+== Start baking ==
+
+We did it! We've done everything required to create bake maps just like the base game.
+<br>
+Now we can go back to the Bake tab mentioned earlier (the one we moved to the top of the Render menu).
+
+Inside this tab, we have a Bake Type drop-down. The ones we are going to use are Combined, Ambient Occlusion, Shadow and Diffuse (unless you skipped Shadow bake additions section).
+<br>
+Before we start baking, make sure that:
+
+* The UV Map selected in every object is our "BakeMap" UV map.
+* The bake image (Bake1) texture is selected in the Shading tab
+* The margin size of our bake is around 4px, and the type is Adjacent Faces.
+* Before starting another type of bake, we have saved our last bake result by going to the UV Editor and selecting Image > Save As
+* You are currently in Render Mode in order to start the bake
