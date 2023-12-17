@@ -362,7 +362,7 @@ We did it! We've done everything required to create bake maps just like the base
 <br>
 Now we can go back to the Bake tab mentioned earlier (the one we moved to the top of the Render menu).
 
-Inside this tab, we have a Bake Type drop-down. The ones we are going to use are Combined, Ambient Occlusion, Shadow and Diffuse (unless you skipped Shadow bake additions section).
+Inside this tab, we have a Bake Type drop-down. The ones we are going to use are Combined, Ambient Occlusion, Shadow and Diffuse (unless you skipped [https://github.com/InfinaMii/MK8-Mod-Docs/wiki/Baking-lights-and-shadows#shadow-bake-additions Shadow bake additions] section).
 <br>
 Before we start baking, make sure that:
 
@@ -371,3 +371,46 @@ Before we start baking, make sure that:
 * The margin size of our bake is around 4px, and the type is Adjacent Faces.
 * Before starting another type of bake, we have saved our last bake result by going to the UV Editor and selecting Image > Save As
 * You are currently in Render Mode in order to start the bake
+
+=== Ambient Occlusion and Shadows ===
+
+Let's start by baking Ambient Occlusion.
+<br>
+Pick Ambient Occlusion under the Bake Type drop-down and hit Bake.
+<br>
+After it has finished, check if there are any black spots visible in Solid mode. This will be because the UV Island is less than 1 pixel, so scale it up and hit bake again.
+
+Remember to save your bake texture before baking another map!
+
+Next we will do the shadows.
+<br>
+Here we don't need to change any settings, but we do need to hide any lights other than the sun.
+<br>
+Once that is done, you can hit Bake again.
+
+=== Diffuse ===
+''Skip this section if you skipped [https://github.com/InfinaMii/MK8-Mod-Docs/wiki/Baking-lights-and-shadows#shadow-bake-additions Shadow bake additions]''
+
+Select every object you would like to bake and go to the Shading section.
+<br>
+Connect the Diffuse node setup from earlier into the Base Color input of our material, and make sure to select your bake texture again.
+<div>
+Go to the Bake menu again, and change the Bake Type to Diffuse. Then, open the Influence tab under Bake and uncheck the Direct and Indirect boxes. Make sure you enable these again before baking a different texture!
+<div>
+Press Bake. We will combine this with our other maps later.
+
+=== Lightmap ===
+
+To bake the lightmap, set the Sun's strength very low (e.g. 0.005).
+<div>
+Go back to World Properties and make sure the strength of the environment is also low (e.g. 0.05).
+<div>
+Remember to revert these changes if you want to rebake any of the other maps.
+<div>
+Go to the Shading tab and disconnect the Base Color parameter for every material you want to bake, and change the Base Color to a low value such as 0.1.
+<div>
+Now unhide all additional light sources, select the Combined bake type, and uncheck all of the boxes under Influence. You can now hit bake!
+<div>
+If you feel like the image has too much noise, don't worry - we will tackle that in the next chapter.
+
+= Image editing =
