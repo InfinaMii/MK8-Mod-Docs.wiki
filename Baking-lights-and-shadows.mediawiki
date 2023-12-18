@@ -140,7 +140,7 @@ For nighttime courses, you may need to increase the AO distance to something fro
 
 Finally, scroll all the way down to the Bake tab. We will be using this a lot, so click the 8 dots on the right and drag this to the top.
 <br>
-For now, all we need to do here is to open the Margin tab and change the size to 4px.
+For now, all we need to do here is to open the Output > Margin tab and change the size to 4px.
 <br>
 We should also change the Type to Adjacent Faces.
 
