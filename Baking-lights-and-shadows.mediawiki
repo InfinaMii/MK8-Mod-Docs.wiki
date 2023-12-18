@@ -220,7 +220,7 @@ The most common size is 4K (4096x4096) or another power of 2, but any resolution
 <br>
 Next, choose a name for the image. Let’s just call it Bake1 and hit OK.
 <br>
-Now for the annoying part - We have to repeat this for every material in our scene. Rather than creating an image this time, we can just select the drop-down to the left of the New button and find our Bake1 image.
+Now for the annoying part - We have to repeat this for every material in our scene. Rather than creating an image this time, we can just select the drop-down to the left of the New button and find our Bake1 image or copy the node and paste it in all objects.
 
 Make sure that, before you select a different object, the new image texture node we created is highlighted.
 <br>
