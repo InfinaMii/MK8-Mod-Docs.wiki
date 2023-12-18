@@ -186,7 +186,7 @@ If you feel like you need to throw more lights into the scene, go for it!
 <br>
 Make sure you create a separate collection to store these in, however, as we will need to hide them when baking shadows. Shadow bakes only include the sun, all other lights a will be baked as part of your lightmap.
 <br>
-Don't be afraid to go with high values for the strength of these lights, as course models are so big that you might need to reach megawatts (MW in order for it to be visible on your bake map.
+Don't be afraid to go with high values for the strength of these lights, as course models are so big that you might need to reach megawatts (MW) in order for it to be visible on your bake map.
 
 === Emission textures ===
 
