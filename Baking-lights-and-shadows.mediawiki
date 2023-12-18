@@ -75,7 +75,7 @@ You can now create a new scene and import your model by going to File > Import >
 <br>
 We can also delete the default cube model, camera and light as we won't be using these.
 <br>
-Make sure that the Clip Start and Clip End values in the View tab of the sidebar (opened by pressing N) are around 2m and 100000m respectively.
+Make sure that the Clip Start and Clip End values in the View tab of the sidebar (opened by pressing N) are around 2 m and 100000 m respectively.
 
 Your scene should now look something like this:
 <div>
@@ -89,7 +89,9 @@ Select Texture under the color options, and your model should have its textures 
 
 [[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/63eb9e91-f006-4aba-8745-707a1bd1d27a.png]]
 
-This menu is pretty important, as we can view everything about the materials including reflections, normal maps, colors etc.
+Right now we are on Solid mode, but there are other important modes as well.
+<br>
+Material Preview is where we can view everything about the materials including reflections, normal maps, colors etc.
 <br>
 Rendered is what we’ll use to bake our maps, as this mode renders everything related to lighting such as the shadows and ambient occlusion.
 <br>
