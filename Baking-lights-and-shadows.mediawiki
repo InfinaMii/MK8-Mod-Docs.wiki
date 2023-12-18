@@ -176,7 +176,7 @@ We will now change the direction the sun shines. Open the Object Properties wind
 
 With the sun object selected you should have a green lightbulb icon beneath the Object Properties tab. This is where we can change settings for our light.
 <br>
-Let's change the color of our sun. We will choose a warmer orange color to match our sunset skybox, but you can also choose a colder color if it fits better with your course (for example, nighttime or midday).
+Let's change the color of our sun. We will choose a warmer orange color to match our autumn-esque vibe for the course, but you can also choose a colder color if it fits better with your course (for example, nighttime or winter-themed).
 <br>
 We also need to change the Angle value. This determines how blurry shadows will be the further away they are from the sun. In Mario Kart 8, this value would be roughly 10º.
 
