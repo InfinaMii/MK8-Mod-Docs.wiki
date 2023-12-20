@@ -1,4 +1,4 @@
-original guide by rodmjorgeh [https://docs.google.com/document/d/1TxgjOsM3FAJb-PnugwJeyd33MfTGPEtHCFolKVaIGHs/edit#heading=h.rnf7ea7vshru here]
+original guide by rodmjorgeh [https://docs.google.com/document/d/1TxgjOsM3FAJb-PnugwJeyd33MfTGPEtHCFolKVaIGHs here]
 
 TODO: Add more images, improve line spacing and formatting, finish writing all relevant info, add images for icons (if possible)
 
@@ -416,3 +416,5 @@ Now unhide all additional light sources, select the Combined bake type, and unch
 If you feel like the image has too much noise, don't worry - we will tackle that in the next chapter.
 
 = Image editing =
+
+View rodmjorgeh's guide [https://docs.google.com/document/d/1TxgjOsM3FAJb-PnugwJeyd33MfTGPEtHCFolKVaIGHs/edit#heading=h.t71pg5xxm3m7 here] for image editing and importing to Track Studio (this page is currently unfinished)
