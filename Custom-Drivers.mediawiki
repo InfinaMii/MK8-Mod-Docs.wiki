@@ -18,7 +18,7 @@ the bones and the model's hair should be horizontal in order for this to work co
 <br>
 you must replace a character that has these bones in order for this to work -peach, pink gold peach, pauline etc.
 <br>
-each of these characters has a different physics strength however, for example pgp's hair doesn't move as much as peach's. this is probably why it doesn't work for other characters (their strength is probably 0)
+each of these characters has a different physics strength however, for example pgp's hair doesn't move as much as peach's.
 
 additional bones that rotate as you move (but don't have applied physics/gravity) include hairL/hairR, mustacheL/mustacheR
 
