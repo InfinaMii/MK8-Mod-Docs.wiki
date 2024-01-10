@@ -1,6 +1,12 @@
 ## Welcome to the Mario Kart 8 Modding wiki!
 This page includes guides and tutorials to help you you create your own mods for Mario Kart 8 and Mario Kart 8 Deluxe.
 
+Requirements for creating mods:
+- Dumped copy of Mario Kart 8/Mario Kart 8 Deluxe
+- Windows (modding software doesn't work on mac/linux/mobile)
+- .NET 5.0
+- C++ redist 
+
 ### Important Software
 - Template Software Formatting ([download](https://)) ([website](https://)) \
 This isn't a real software (copy+paste to add a new item to the list)
