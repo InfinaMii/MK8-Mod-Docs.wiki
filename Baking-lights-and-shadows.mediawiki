@@ -165,7 +165,7 @@ If your texture has normal maps, you'll need to apply them in the Shading tab.
 <br>
 This will affect all types of baking and make the normal maps pop more in-game.
 
-[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/f0b851bf-3d90-47dc-a9cf-0f7aef70696e]]
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/f0b851bf-3d90-47dc-a9cf-0f7aef70696e.png]]
 
 To do this, go to the Material Properties tab and scroll down to Normal. Here we need to select Normal Map, and then click on the Color property and select Image Texture. We can now select our normal map texture or open it if you haven't already added it to your scene.
 <br>
@@ -197,7 +197,7 @@ Press N to open the sidebar, and select "MK8" on the right. You should now be ab
 <br>
 Right now, we want to press "Add Bake UV Map to Selected". This will add a second UV map to all of our meshes and select it.
 
-[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/7e834acf-90e4-4567-89da-1cf48d61bb2d]]
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/7e834acf-90e4-4567-89da-1cf48d61bb2d.png]]
 
 We also want to press "Add Bake Texture Map to Selected". In the bottom left of our viewport, there should be a small black box. Expand it, and we can see extra settings for this texture.
 <br>
@@ -207,7 +207,7 @@ The most common size for these is 4K (4096x4096) and other powers of 2, but donâ
 <br>
 The other option is Texture Name. If you only plan to make one bake texture you can leave this as-is, but if you want to create different bake textures for different objects make sure to select the objects you want and enter a different name for each bake.
 
-[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/872fdba5-6b47-4d05-a00b-224e167bb7c0]]
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/872fdba5-6b47-4d05-a00b-224e167bb7c0.png]]
 
 Now the mesh should've turned black. Don't worry - this is normal! This happens because when rendering in Solid mode, it will automatically use the selected image rather than the image attached to the Texture node.
 <br>
@@ -290,7 +290,7 @@ In the Bake Tools panel, there are two buttons - Default Preset and Nighttime Pr
 <br>
 This preset will configure a lot of the important settings for you, but if you want a finer control over the look of your track see the Rendering Setup and Sun Settings sections of [https://docs.google.com/document/d/1TxgjOsM3FAJb-PnugwJeyd33MfTGPEtHCFolKVaIGHs/edit#heading=h.luy5u6yfhzt4 Rodmjorgeh's guide].
 
-[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/dc9c6834-ccda-46f8-9dfb-89d41a62e36b]]
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/dc9c6834-ccda-46f8-9dfb-89d41a62e36b.png]]
 
 == Start baking ==
 
@@ -298,7 +298,7 @@ We did it! We've done everything required to create bake maps just like the base
 
 Back in the Bake Tools panel, there will be a drop-down where we can choose what type of bake we would like to perform. This will automatically change the material and render settings to match how this bake would look in Mario Kart 8.
 
-[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/31aef72f-7fa6-47b7-9362-87337921a36a]]
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/31aef72f-7fa6-47b7-9362-87337921a36a.png]]
 
 Before we start baking, make sure that you press "Select Bake" to make sure the bake texture and UV is selected - this ensures we don't accidentally overwrite one of our other textures or bake over the texture in the wrong place.
 <br>
@@ -309,7 +309,7 @@ Now we can press the "Bake" button in the panel to start baking!
 <br>
 If the button is greyed out, this is because you have selected objects that aren't meshes. You can deselect them by pressing the "Deselect Non-Mesh Objects" button in the Object Tools panel above.
 
-[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/c04cba6e-6659-4b06-b4e2-3783c712b792]]
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/c04cba6e-6659-4b06-b4e2-3783c712b792.png]]
 
 After your bake has finished, check if there are any black spots visible in Solid mode.
 <br>
@@ -346,4 +346,4 @@ If you would like to copy an existing course's sun direction into Blender to see
 <br>
 This will change your sun's rotation to match the direction of the sun in your chosen Mario Kart 8 course.
 
-[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/5553bb3e-c345-4cd4-a961-3c09391f366a]]
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/5553bb3e-c345-4cd4-a961-3c09391f366a.png]]
