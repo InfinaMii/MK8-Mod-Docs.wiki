@@ -153,6 +153,12 @@ What this will do is make the whole course fit with the environment around it, c
 
 Notice that it’s easier to see the pixels in the darker shadows on the right and harder to see the actual texture?
 
+== Additional textures ==
+
+Courses in Mario Kart 8 usually have more than just diffuse (color) textures applied to them.
+<br>
+These additional textures can be used to enhance our bake and give it more detail.
+
 === Normal maps ===
 
 If your texture has normal maps, you'll need to apply them in the Shading tab.
