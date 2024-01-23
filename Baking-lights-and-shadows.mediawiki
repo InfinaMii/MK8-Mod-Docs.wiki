@@ -36,7 +36,7 @@ Because of this, baking your lighting and shadows well has a huge impact on how 
 
 In this guide you will learn how to bake the lights, shadows and ambient occlusion as textures for use in your Mario Kart 8 courses.
 
-We will be using a custom Blender plugin in order to automate a lot of the process. It can be downloaded [https://github.com/InfinaMii/MK8-Mod-Docs/raw/main/plugins/mk8_tools_1.0.0.zip here].
+We will be using a custom Blender add-on in order to automate a lot of the process. It can be downloaded [https://github.com/InfinaMii/MK8-Mod-Docs/raw/main/addons/mk8_tools_1.0.0.zip here].
 
 This is based on [https://docs.google.com/document/d/1TxgjOsM3FAJb-PnugwJeyd33MfTGPEtHCFolKVaIGHs Rodmjorgeh's guide], which includes instructions on how to do all of these steps manually. 
 <br>
@@ -191,7 +191,7 @@ Now that we've set up our scene, we can finally begin the process of baking.
 
 In order for our bakes to appear, we need to create an image where it can store its information.
 <br>
-Luckily, this is included in the plugin we installed earlier.
+Luckily, this is included in the add-on we installed earlier.
 
 Press N to open the sidebar, and select "MK8" on the right. You should now be able to see all of the options the tool provides.
 <br>
@@ -223,7 +223,7 @@ If you feel like there are too many objects and faces to bake in one texture, do
 <br>
 Just make sure the ones you've selected have the exact same baking image. Storing objects with the same baking image in separate collections can help with this a ton.
 <br>
-Also, make sure you press "Select Bake" in the plugin's panel before unwrapping any UVs, in case you end up replacing the texture's UV by accident!
+Also, make sure you press "Select Bake" in the add-on's panel before unwrapping any UVs, in case you end up replacing the texture's UV by accident!
 
 With this out of the way, read all of these options carefully to decide what will be best to suit your needs:
 
@@ -282,7 +282,7 @@ The generated UV map should look similar to this:
 
 == Render Settings ==
 
-Usually we would configure render settings manually for each bake type, but thanks to the plugin we installed we don't have to do this.
+Usually we would configure render settings manually for each bake type, but thanks to the add-on we installed we don't have to do this.
 <br>
 What we do need to do however is choose a render preset.
 
@@ -335,7 +335,7 @@ They should now be saved in the folder you selected, and be named based on what 
 
 This guide only covers the process of baking your course. For details on how to combine these textures and import them into Track Studio, view rodmjorgeh's guide [https://docs.google.com/document/d/1TxgjOsM3FAJb-PnugwJeyd33MfTGPEtHCFolKVaIGHs/edit#heading=h.t71pg5xxm3m7 here].
 
-There is one more thing we can do with the plugin though, so come back once you get to the "Sun Direction" section:
+There is one more thing we can do with the add-on though, so come back once you get to the "Sun Direction" section:
 
 == Importing Sun Direction from Blender to Track Studio (and vice-versa) ==
 
@@ -343,7 +343,7 @@ In Track Studio, you will be able to edit the course's bgenv file, which deals w
 
 To get these values from Blender, first select your Sun.
 <br>
-In our plugin panel we should now have access to two buttons: "Direction > Sun" and "Sun > Direction". To copy our sun's rotation to Track Studio, we want to press the "Sun > Direction" button.
+In our add-on panel we should now have access to two buttons: "Direction > Sun" and "Sun > Direction". To copy our sun's rotation to Track Studio, we want to press the "Sun > Direction" button.
 <br>
 Now, copy the X, Y and Z values above to our MainLight0 in the same order. This will make the sun in our Mario Kart 8 course point in the same direction as our shadows do in our bake textures.
 <br><br>
