@@ -296,13 +296,19 @@ This preset will configure a lot of the important settings for you, but if you w
 
 We did it! We've done everything required to create bake maps just like the base game.
 
-Back in the Bake Tools panel, there will be a drop-down where we can choose what type of bake we would like to perform. This will automatically change the material and render settings to match how this bake would look in Mario Kart 8.
+Back in the Bake Tools panel, make sure the skybox we created is selected in the Skybox field.
+<br>
+This makes sure our skybox isn't affected by any of the changes that happen when selecting our bake type.
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/7accf340-ae75-43a9-a96e-9489af14ab25.png]]
+
+Now, select what type of bake you would like to perform in the drop-down beneath the Bake button. This will automatically change the material and render settings to match how this bake would look in Mario Kart 8.
 
 [[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/31aef72f-7fa6-47b7-9362-87337921a36a.png]]
 
 Before we start baking, make sure that you press "Select Bake" to make sure the bake texture and UV is selected - this ensures we don't accidentally overwrite one of our other textures or bake over the texture in the wrong place.
 <br>
-Also, make sure you've saved your bake textures whenever you start a new type of bake!
+Make sure you've saved your bake textures whenever you start a new type of bake!
 <br><br>
 
 Now we can press the "Bake" button in the panel to start baking!
