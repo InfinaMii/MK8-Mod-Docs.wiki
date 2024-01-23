@@ -286,7 +286,7 @@ Usually we would configure render settings manually for each bake type, but than
 <br>
 What we do need to do however is choose a render preset.
 
-In the Bake Tools panel, there are two buttons - Default Preset and Nighttime Preset. Press whichever button relates to the time of day your scene will be in.
+In the Bake Tools panel, there are a few buttons under Render Settings - Daytime Preset, Sunset Preset and Nighttime Preset. Press whichever button relates to the time of day your scene will be in.
 <br>
 This preset will configure a lot of the important settings for you, but if you want a finer control over the look of your track see the Rendering Setup and Sun Settings sections of [https://docs.google.com/document/d/1TxgjOsM3FAJb-PnugwJeyd33MfTGPEtHCFolKVaIGHs/edit#heading=h.luy5u6yfhzt4 Rodmjorgeh's guide].
 
