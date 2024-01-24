@@ -1,1 +1,1 @@
-now enjoy with the results 👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍❤️❤️❤️❤️❤️❤️🗣️🗣️🗣️🗣️🗣️🔥🔥🔥🔥🔥🔥
+i love mario kart fr fr
