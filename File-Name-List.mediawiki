@@ -623,7 +623,7 @@ These are sorted by game, then alphabetically
 |Cnsw_53
 |-
 |GCN
-|Daisy Crusier
+|Daisy Cruiser
 |Cnsw_46
 |-
 |GCN
