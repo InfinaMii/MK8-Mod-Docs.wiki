@@ -92,6 +92,18 @@ If everything looks too dark on Solid mode, click the sphere and select the ligh
 
 [[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/ee2df4a5-3a9e-43bd-92ca-3fd0ec4923e4.png]]
 
+=== Setting mesh normals ===
+
+Mario Kart 8 uses average normals on its objects, so we'll use it too.
+
+This makes sure things such as the player having shadows cast from models and map objects works correctly.
+<br>
+Select every object by pressing A, and enter Edit Mode by pressing Tab or selecting it in the Mode drop-down in the top-left corner of your screen.
+
+[[https://github.com/InfinaMii/MK8-Mod-Docs/assets/49457443/27cf3ccd-7c30-4050-840e-ea78150ef54f.png]]
+
+Now that you're in Edit Mode, press A again to select everything and then go to Mesh > Normals (or Alt + N) > Average > Face Area. Now the normals of every mesh in the scene has been recalculated.
+
 == Rendering settings ==
 
 === Changing rendering engine ===
@@ -134,7 +146,7 @@ Don't be afraid to go with high values for the strength of these lights, as cour
 
 For our environment, we will recreate the skybox used in game. 
 
-In order to do this, we need to add a Sphere. Press Add (Shift + A) > Mesh > UV Sphere and scale this Sphere until it covers the entire track. 
+In order to do this, we need to add a Sphere. Press Add (Shift + A) > Mesh > UV Sphere and scale this Sphere until it covers the entire track.
 <br>
 Next, we need to create a material for this sphere because we want to choose a color for it. 
 
@@ -145,7 +157,7 @@ For example, a sunset requires the sky color to be purple, because the skybox th
 
 Next, under its Object Properties, go to Visibility > Ray Visibility and uncheck Shadow.
 
-This will only be used for lightmaps, so you can hide the object for now.
+This object will only be used for lightmaps, so you can hide the object for now.
 <br>
 What this will do is make the whole course fit with the environment around it, creating reflections and making shadows more inline with the sky color.
 
